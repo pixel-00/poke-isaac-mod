@@ -1,5 +1,12 @@
 local luckyStar = Isaac.GetItemIdByName("Lucky Star")
 
+-- tweaks to make:
+-- Keep lucky penny chance, but scale down as the luck increases.
+-- Significantly drop golden key and bomb chance.
+-- Key: Luck / 250, max out at 20% at 50 luck
+-- Bomb: Luck / 500, max out at 10% at 50 luck
+-- keep track of when luck has already been rolled for a given entity. possibly use initseed?
+
 function mod:LuckyUpgrade(pickup)
     local replace = false
     local spawnExtra = false

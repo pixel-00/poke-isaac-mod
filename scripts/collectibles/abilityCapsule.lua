@@ -113,9 +113,22 @@ function mod:UseItem(item, rng, player, useFlags, activeSlot, varData)
     Game():GetHUD():ShowItemText(player, Isaac.GetItemConfig():GetCollectible(Isaac.GetItemIdByName(newAbility)), true)
     SFXManager():Play(SoundEffect.SOUND_VAMP_GULP)
     return {
-        Remove = true,
         ShowAnim = true
     }
 end
 
+function mod:ChargeCapsule()
+    local function f(player)
+        for _, slot in pairs(ActiveSlot) do
+            local activeItem = player:GetActiveItem(slot)
+            if activeItem == abilityCapsule then
+                player:FullCharge(slot)
+            end
+        end
+    end
+
+    mod:DoForAllPlayers(f)
+end
+
 mod:AddCallback(ModCallbacks.MC_USE_ITEM, mod.UseItem, abilityCapsule)
+mod:AddCallback(ModCallbacks.MC_POST_NEW_LEVEL, mod.ChargeCapsule)

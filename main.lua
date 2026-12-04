@@ -17,18 +17,18 @@ include("scripts.collectibles.coconutWater")
 include("scripts.collectibles.foolsMap")
 include("scripts.collectibles.luckyStar")
 include("scripts.collectibles.promoOffer")
-include("scripts.collectibles.tabulaRasa")
+include("scripts.collectibles.waxTablet")
 include("scripts.collectibles.temperTantrum")
 include("scripts.collectibles.pairODice")
 include("scripts.collectibles.lazyBones")
 include("scripts.collectibles.junkFood")
-include("scripts.collectibles.earlyOnset")
+include("scripts.collectibles.concussion")
 include("scripts.collectibles.couchCushion")
 include("scripts.collectibles.looseFeathers")
 include("scripts.collectibles.flySwatter")
-include("scripts.collectibles.technicalMachine") -- !!! needs to be nerfed to 12 room charge
+include("scripts.collectibles.technicalMachine")
 include("scripts.collectibles.technicalRecord")
-include("scripts.collectibles.abilityCapsule") --!!! Make it a one floor charge, like eraser
+include("scripts.collectibles.abilityCapsule")
 include("scripts.collectibles.chestOfChests")
 
 -- Ability Capsule Passives !!! Make them quest items for T isaac

@@ -10,21 +10,21 @@
     <passive id="9" name="Fool's Map" gfx="fool's_map_item.png" description="Random secrets" quality="0" craftquality="0" tags="offensive summonable"/>
     <passive id="10" name="Lucky Star" gfx="lucky_star_item.png" description="The lucky get luckier" quality="3" craftquality="3" tags="offensive summonable"/>
     <passive id="11" name="Promo Offer" gfx="promo_offer_item.png" description="Buy one, get one" quality="3" craftquality="3" tags="offensive summonable"/>
-    <active id="12" name="Tabula Rasa" gfx="placeholder.png" description="placeholder" quality="3" craftquality="3" maxcharges="0" chargetype="special" tags="offensive"/>
+    <active id="12" name="Wax Tablet" gfx="wax_tablet_item.png" description="Tabula Rasa" quality="4" craftquality="4" maxcharges="0" chargetype="special" tags="offensive"/>
     <trinket id="13" name="Focus Sash" gfx="focus_sash_item.png" description="Close call!"/>
-    <trinket id="14" name="Key Cutter" gfx="placeholder.png" description="Recycle them"/>
+    <trinket id="14" name="Key Cutter" gfx="key_cutter_item.png" description="Recycle them"/>
     <passive id="15" name="Temper Tantrum" gfx="temper_tantrum_item.png" description="May your rage consume you" quality="2" craftquality="2" tags="offensive summonable"/>
     <active id="16" name="Pair o' Dice" gfx="pair_o_dice_item.png" description="Shake 'em, then roll 'em!" quality="4" craftquality="4" maxcharges="4" chargetype="normal" tags="offensive"/>
-    <passive id="17" name="Lazy Bones" gfx="lazy_bones_item.png" description="placeholder" quality="2" craftquality="2" cache="damage speed" tags="nolostbr summonable"/>
+    <passive id="17" name="Lazy Bones" gfx="lazy_bones_item.png" description="Can't get up..." quality="2" craftquality="2" cache="damage speed" tags="nolostbr summonable"/>
     <passive id="18" name="Junk Food" gfx="junk_food_item.png" description="HP up + you feel rotten" quality="1" craftquality="1" maxhearts="2" hearts="2" tags="nolostbr"/>
-    <passive id="19" name="Early Onset" gfx="early_onset_item.png" description="What's going on?!" quality="3" craftquality="3" tags="offensive summonable"/>
+    <passive id="19" name="Concussion" gfx="concussion_item.png" description="You feel hazy" quality="3" craftquality="3" tags="offensive summonable"/>
     <passive id="20" name="Couch Cushion" gfx="couch_cushion_item.png" description="I can't believe it was under there!" quality="2" craftquality="2" tags="offensive summonable"/>
     <passive id="21" name="Loose Feathers" gfx="loose_feathers_item.png" description="Blow them away" quality="2" craftquality="2" cache="firedelay tearflag size shotspeed" tags="offensive summonable"/>
     <passive id="22" name="Fly Swatter" gfx="fly_swatter_item.png" description="I hate bugs" quality="1" craftquality="1" cache="shotspeed" tags="offensive summonable"/>
-    <active id="23" name="Technical Machine" gfx="technical_machine_item.png" description="Wield the power of learning" quality="3" craftquality="3" maxcharges="6" chargetype="normal" tags="offensive"/>
-    <active id="24" name="Technical Record" gfx="technical_record_item.png" description="Teach yourself something amazing" quality="3" craftquality="3" maxcharges="0" chargetype="special" tags="offensive"/>
+    <active id="23" name="Technical Machine" gfx="technical_machine_item.png" description="Wield the power of learning" quality="3" craftquality="3" maxcharges="10" chargetype="normal" tags="offensive"/>
+    <active id="24" name="Technical Record" gfx="technical_record_item.png" description="Learn your destiny" quality="3" craftquality="3" maxcharges="0" chargetype="special" tags="offensive"/>
     <active id="25" name="Chest of Chests" gfx="chest_of_chests_item.png" description="Chest spawner" quality="2" craftquality="2" maxcharges="1" chargetype="normal" keys="5" tags="offensive"/>
-    <active id="26" name="Ability Capsule" gfx="ability_capsule_item.png" description="placeholder" quality="2" craftquality="2" maxcharges="0" chargetype="special" tags="offensive"/>
+    <active id="26" name="Ability Capsule" gfx="ability_capsule_item.png" description="Special abilities" quality="2" craftquality="2" maxcharges="1" chargetype="special" tags="offensive"/>
     <passive id="27" name="Huge Power" gfx="ability_capsule_item.png" description="DMG up" cache="damage" hidden="true"/>
     <passive id="28" name="Intimidate" gfx="ability_capsule_item.png" description="Mass fear" hidden="true"/>
     <passive id="29" name="Levitate" gfx="ability_capsule_item.png" description="Flight without frills" cache="flying" hidden="true"/>
@@ -56,6 +56,6 @@
     <passive id="55" name="Mega Launcher" gfx="ability_capsule_item.png" description="Water pulse tears" cache="damage tearflag size" hidden="true"/>
     <passive id="56" name="Stamina" gfx="ability_capsule_item.png" description="Protection when hit" hidden="true"/>
     <trinket id="57" name="Air Balloon" gfx="air_balloon_item.png" description="Don't let it pop!" cache="flying"/>
-    <trinket id="58" name="Magnifying Glass" gfx="placeholder.png" description="Smaller than I thought"/>
+    <trinket id="58" name="Magnifying Glass" gfx="magnifying_glass_item.png" description="Smaller than I thought"/>
     <active id="59" name="Pair o' Dice​" gfx="pair_o_dice_alt.png" description="Shake 'em, then roll 'em!" quality="4" craftquality="4" maxcharges="4" chargetype="normal" tags="offensive" hidden="true"/>
 </items>

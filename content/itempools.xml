@@ -5,12 +5,13 @@
         <Item Name="Lucky Star" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Lazy Bones" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Temper Tantrum" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
-        <Item Name="Early Onset" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Concussion" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Couch Cushion" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Loose Feathers" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Pair o' Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Technical Machine" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Fly Swatter" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Wax Tablet" Weight="0.2" DecreaseBy="0.2" RemoveOn="0.1"/>
     </Pool>
     <Pool Name="shop">
         <Item Name="Amulet Coin" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
@@ -23,13 +24,9 @@
         <Item Name="Coconut Water" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Junk Food" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
     </Pool>
-    <Pool Name="angel">
-        <Item Name="Tabula Rasa" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
-    </Pool>
     <Pool Name="secret">
         <Item Name="Hidden Machine" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Leftovers" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
-        <Item Name="Early Onset" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Chest of Chests" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
     </Pool>
     <Pool Name="goldenChest">
@@ -68,7 +65,7 @@
         <Item Name="Couch Cushion" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
     </Pool>
     <Pool Name="woodenChest">
-        <Item Name="Tabula Rasa" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Wax Tablet" Weight="0.2" DecreaseBy="0.2" RemoveOn="0.1"/>
     </Pool>
     <Pool Name="rottenBeggar">
         <Item Name="Leftovers" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
