@@ -3,7 +3,7 @@ local trafficCone = Isaac.GetItemIdByName("Traffic Cone")
 function mod:GiveStats(player, cacheFlags)
     if (cacheFlags & CacheFlag.CACHE_LUCK) == CacheFlag.CACHE_LUCK then
         local itemCount = player:GetCollectibleNum(trafficCone)
-        player.Luck = player.Luck + (itemCount * 2)
+        player.Luck = player.Luck + itemCount
     end
 end
 

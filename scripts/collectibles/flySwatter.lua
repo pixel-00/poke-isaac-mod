@@ -112,7 +112,7 @@ function mod:ApplyStats(player, cacheFlags)
     local itemCount = player:GetCollectibleNum(flySwatter)
 
     if (cacheFlags & CacheFlag.CACHE_SHOTSPEED) == CacheFlag.CACHE_SHOTSPEED then
-        local shotSpeedToAdd = 0.6 * itemCount
+        local shotSpeedToAdd = 0.33 * itemCount
 
         player.ShotSpeed = player.ShotSpeed + shotSpeedToAdd
     end

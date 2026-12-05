@@ -31,7 +31,7 @@ include("scripts.collectibles.technicalRecord")
 include("scripts.collectibles.abilityCapsule")
 include("scripts.collectibles.chestOfChests")
 
--- Ability Capsule Passives !!! Make them quest items for T isaac
+-- Ability Capsule Passives
 include("scripts.collectibles.abilities.hugePower")
 include("scripts.collectibles.abilities.intimidate")
 include("scripts.collectibles.abilities.levitate")

@@ -4,7 +4,7 @@
         <info text="Isaac takes damage at the start of each new floor"/>
     </collectible>
     <collectible id="2">
-        <info text="Grants 1-5 coins when defeating a boss"/>
+        <info text="Grants 1-3 coins when defeating a boss"/>
         <info text="At least 1 lucky penny is guaranteed to appear"/>
     </collectible>
     <collectible id="3">
@@ -31,7 +31,7 @@
         <info text="Randomly reveals rooms on the map"/>
     </collectible>
     <collectible id="10">
-        <info text="Chance to replace pennies with lucky pennies, and bombs and keys with their golden variants"/>
+        <info text="Chance to spawn a lucky penny when picking up a penny"/>
         <info text="Chance increases with luck"/>
         <info text="Drops a lucky penny on pickup"/>
     </collectible>

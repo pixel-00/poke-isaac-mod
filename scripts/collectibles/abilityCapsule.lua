@@ -122,7 +122,7 @@ function mod:ChargeCapsule()
         for _, slot in pairs(ActiveSlot) do
             local activeItem = player:GetActiveItem(slot)
             if activeItem == abilityCapsule then
-                player:FullCharge(slot)
+                player:FullCharge(slot, true)
             end
         end
     end
