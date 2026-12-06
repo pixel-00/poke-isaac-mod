@@ -44,18 +44,19 @@ end
 
 function mod:DuplicatePurchase(pickup, collider, low)
     local player = collider:ToPlayer()
-    if player and player:HasCollectible(promoOffer) and pickup:IsShopItem() then
-        if pickup.Price <= player:GetNumCoins() and mod:CanPurchase(player, pickup) then
-            local spawnPosition = Game():GetLevel():GetCurrentRoom():FindFreePickupSpawnPosition(pickup.Position)
-            local subType = 0
-            if pickup.SubType == HeartSubType.HEART_SOUL then
-                local rng = player:GetCollectibleRNG(promoOffer)
-                subType = mod:GetSoulHeartSubType(rng)
-            elseif pickup.SubType == HeartSubType.HEART_ETERNAL or pickup.SubType == HeartSubType.HEART_BLACK or pickup.SubType == HeartSubType.HEART_BONE or (pickup.SubType == Card.CARD_HOLY and Game():GetLevel():GetCurrentRoom():GetType() == RoomType.ROOM_ANGEL) then
-                subType = pickup.SubType
-            end
-            Game():Spawn(EntityType.ENTITY_PICKUP, pickup.Variant, spawnPosition, Vector(0,0), collider, subType, rng:GetSeed())
+
+    if player and player:HasCollectible(promoOffer) and pickup:IsShopItem() and pickup.Price <= player:GetNumCoins() and mod:CanPurchase(player, pickup) then
+        local spawnPosition = Game():GetLevel():GetCurrentRoom():FindFreePickupSpawnPosition(pickup.Position)
+        local subType = 0
+        local rng = player:GetCollectibleRNG(promoOffer)
+
+        if pickup.SubType == HeartSubType.HEART_SOUL then
+            subType = mod:GetSoulHeartSubType(rng)
+        elseif pickup.SubType == HeartSubType.HEART_ETERNAL or pickup.SubType == HeartSubType.HEART_BLACK or pickup.SubType == HeartSubType.HEART_BONE or (pickup.SubType == Card.CARD_HOLY and Game():GetLevel():GetCurrentRoom():GetType() == RoomType.ROOM_ANGEL) then
+            subType = pickup.SubType
         end
+
+        Game():Spawn(EntityType.ENTITY_PICKUP, pickup.Variant, spawnPosition, Vector(0,0), collider, subType, rng:GetSeed())
     end
 end
 
