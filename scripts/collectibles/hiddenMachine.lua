@@ -10,7 +10,12 @@ end
 
 function mod:UseItem(item, rng, player, useFlags, activeSlot, varData)
     player:GetEffects():AddCollectibleEffect(CollectibleType.COLLECTIBLE_LEO, false, 1)
+    Game():GetLevel():RemoveCurses(LevelCurse.CURSE_OF_DARKNESS)
     SFXManager():Play(SoundEffect.SOUND_POWERUP1)
+
+    if (useFlags & UseFlag.USE_CARBATTERY) == UseFlag.USE_CARBATTERY then
+        Game():GetLevel():RemoveCurses(LevelCurse.CURSE_OF_THE_LOST | LevelCurse.CURSE_OF_THE_UNKNOWN | LevelCurse.CURSE_OF_MAZE | LevelCurse.CURSE_OF_BLIND)
+    end
 
     return {ShowAnim = true}
 end

@@ -55,6 +55,10 @@ local function TRPool(player)
 end
 
 function mod:UseTechnicalRecord(item, rng, player, useFlags, activeSlot, varData)
+    if (useFlags & UseFlag.USE_CARBATTERY) == UseFlag.USE_CARBATTERY then
+        return false
+    end
+
     local hud = Game():GetHUD()
     local trPool = TRPool(player)
     local collectible = trPool[rng:RandomInt(#trPool) + 1]

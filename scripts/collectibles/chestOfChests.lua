@@ -24,7 +24,9 @@ function mod:UseItem(item, rng, player, useFlags, activeSlot, varData)
         local subType = 0
         local x = rng:RandomFloat()
 
-        player:AddKeys(-1)
+        if (useFlags & UseFlag.USE_CARBATTERY) ~= UseFlag.USE_CARBATTERY then
+            player:AddKeys(-1)
+        end
 
         if x < 0.01 then
             local y = rng:RandomInt(6)

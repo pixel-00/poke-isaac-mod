@@ -107,6 +107,10 @@ local function GiveAbility(player, ability)
 end
 
 function mod:UseItem(item, rng, player, useFlags, activeSlot, varData)
+    if (useFlags & UseFlag.USE_CARBATTERY) == UseFlag.USE_CARBATTERY then
+        return false
+    end
+
     ClearAbilities(player)
     local newAbility = GetAbility(player, rng)
     GiveAbility(player, newAbility)

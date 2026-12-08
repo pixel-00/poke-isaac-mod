@@ -11,7 +11,6 @@ end
 function mod:TearSize(tear)
 	local player = tear.SpawnerEntity
 	if player and player:ToPlayer() and player:ToPlayer():HasCollectible(megaLauncher) then
-        tear.TearFlags = tear.TearFlags | TearFlags.TEAR_PIERCING
 		tear.Scale = math.min(3 * tear.Scale, math.max(3, tear.Scale)) -- triple tear size but only up to 3
     end
 end

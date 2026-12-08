@@ -1,0 +1,18 @@
+<wisps gfxroot="gfx/familiar/wisps/">
+    <!--Hidden Machine wisp-->
+    <wisp id="3" hp="2" damage="3" layer="1" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" tearFlags2="50" tearColor2="tear_yellow" procChance="0.25"/>
+    <!--Wax Tablet wisp-->
+    <wisp id="12" hp="8" damage="3" layer="2" count="8" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" />
+    <!--Pair o Dice wisp-->
+    <wisp id="16" hp="2" damage="3" layer="1" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" />
+    <!--Technical Machine wisp-->
+    <wisp id="23" hp="2" damage="3" layer="1" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" />
+    <!--Technical Record wisp-->
+    <wisp id="24" hp="5" damage="3" layer="1" count="8" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" />
+    <!--Chest of Chests wisp-->
+    <wisp id="25" hp="1" damage="3" layer="1" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" />
+    <!--Ability Capsule wisp-->
+    <wisp id="26" hp="2" damage="3" layer="1" count="3" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" />
+    <!--Pair o Dice alt wisp-->
+    <wisp id="59" hp="2" damage="3" layer="1" flameColor="flame_blue" coreColor="core_blue" tearColor="tear_blue" />
+</wisps>

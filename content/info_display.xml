@@ -8,7 +8,8 @@
         <info text="At least 1 lucky penny is guaranteed to appear"/>
     </collectible>
     <collectible id="3">
-        <info text="Break rocks by walking over them"/>
+        <info text="Removes curse of darkness"/>
+        <info text="Can break rocks by walking into them while active"/>
         <info text="Grants flight while held"/>
     </collectible>
     <collectible id="4">
@@ -123,7 +124,7 @@
         <info text="Additional chance for Isaac to fart on contact, dealing knockback, damage, or charming"/>
     </collectible>
     <collectible id="40">
-        <info text="Consuming any pill will heal 1/2 red heart" />
+        <info text="Consuming any pill will heal 1/2 red heart"/>
         <info text="Heals 1 red heart instead &lt;collectible=75&gt;" collectible="75"/>
         <info text="Heals 1 rotten heart instead &lt;collectible=654&gt;" collectible="654" notcollectible="75"/>
     </collectible>
