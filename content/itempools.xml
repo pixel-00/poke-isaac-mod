@@ -70,4 +70,35 @@
         <Item Name="Junk Food" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
         <Item Name="Leftovers" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
     </Pool>
+    <Pool Name="greedTreasure">
+        <Item Name="Bubble Beam" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Traffic Cone" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Lucky Star" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Lazy Bones" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Temper Tantrum" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Concussion" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Couch Cushion" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Loose Feathers" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Pair o' Dice" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Technical Machine" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Fly Swatter" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Wax Tablet" Weight="0.2" DecreaseBy="0.2" RemoveOn="0.1"/>
+        <Item Name="Promo Offer" Weight="0.2" DecreaseBy="0.2" RemoveOn="0.1"/>
+    </Pool>
+    <Pool Name="greedBoss">
+        <Item Name="Coconut Water" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Junk Food" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+    </Pool>
+    <Pool Name="greedShop">
+        <Item Name="Promo Offer" Weight="0.1" DecreaseBy="0.1" RemoveOn="0.01"/>
+        <Item Name="Ability Capsule" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+    </Pool>
+    <Pool Name="greedCurse">
+        <Item Name="Life Orb" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+    </Pool>
+    <Pool Name="greedSecret">
+        <Item Name="Hidden Machine" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Leftovers" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+        <Item Name="Chest of Chests" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+    </Pool>
 </ItemPools>
