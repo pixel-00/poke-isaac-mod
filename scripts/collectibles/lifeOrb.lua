@@ -34,5 +34,4 @@ function mod:TakeDamage(rng, spawnPosition)
 end
 
 mod:AddCallback(ModCallbacks.MC_EVALUATE_CACHE, mod.EvaluateCache)
-mod:AddCallback(ModCallbacks.MC_POST_UPDATE, mod.PostUpdate)
 mod:AddCallback(ModCallbacks.MC_PRE_SPAWN_CLEAN_AWARD, mod.TakeDamage)
