@@ -67,7 +67,9 @@ function mod:DuplicatePurchase(pickup, collider, low)
             end
         end
 
+        print("cooldown is " .. cooldown)
         if cooldown == 0 then
+            print("spawning")
             Game():Spawn(EntityType.ENTITY_PICKUP, variant, spawnPosition, Vector(0,0), collider, subType, rng:GetSeed())
         end
     end
