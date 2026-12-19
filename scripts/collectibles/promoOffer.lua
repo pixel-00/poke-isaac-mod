@@ -1,5 +1,7 @@
 local promoOffer = Isaac.GetItemIdByName("Promo Offer")
 
+local cooldown = 0
+
 function mod:CanPurchase(player, pickup)
     local result = pickup.Wait <= 0 and player:CanPickupItem() and player:IsItemQueueEmpty() and not player:IsHoldingItem()
     if pickup.Variant == PickupVariant.PICKUP_HEART then
@@ -65,8 +67,17 @@ function mod:DuplicatePurchase(pickup, collider, low)
             end
         end
 
-        Game():Spawn(EntityType.ENTITY_PICKUP, variant, spawnPosition, Vector(0,0), collider, subType, rng:GetSeed())
+        if cooldown == 0 then
+            Game():Spawn(EntityType.ENTITY_PICKUP, variant, spawnPosition, Vector(0,0), collider, subType, rng:GetSeed())
+        end
+    end
+end
+
+function mod:PostUpdate()
+    if cooldown > 0 then
+        cooldown = cooldown - 1
     end
 end
 
 mod:AddCallback(ModCallbacks.MC_PRE_PICKUP_COLLISION, mod.DuplicatePurchase)
+mod:AddCallback(ModCallbacks.MC_POST_UPDATE, mod.PostUpdate)
