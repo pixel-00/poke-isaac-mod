@@ -1,7 +1,7 @@
 local promoOffer = Isaac.GetItemIdByName("Promo Offer")
 
 function mod:CanPurchase(player, pickup)
-    local result = pickup.Wait <= 0 and player:CanPickupItem() and not player:IsHoldingItem()
+    local result = pickup.Wait <= 0 and player:CanPickupItem() and player:IsItemQueueEmpty() and not player:IsHoldingItem()
     if pickup.Variant == PickupVariant.PICKUP_HEART then
         local subType = pickup.SubType
         if subType == HeartSubType.HEART_FULL or subType == HeartSubType.HEART_HALF or subType == HeartSubType.HEART_DOUBLEPACK or subType == HeartSubType.HEART_SCARED then
@@ -47,6 +47,7 @@ function mod:DuplicatePurchase(pickup, collider, low)
 
     if player and player:HasCollectible(promoOffer) and pickup:IsShopItem() and pickup.Price <= player:GetNumCoins() and mod:CanPurchase(player, pickup) then
         local spawnPosition = Game():GetLevel():GetCurrentRoom():FindFreePickupSpawnPosition(pickup.Position)
+        local variant = pickup.Variant
         local subType = 0
         local rng = player:GetCollectibleRNG(promoOffer)
 
@@ -56,7 +57,15 @@ function mod:DuplicatePurchase(pickup, collider, low)
             subType = pickup.SubType
         end
 
-        Game():Spawn(EntityType.ENTITY_PICKUP, pickup.Variant, spawnPosition, Vector(0,0), collider, subType, rng:GetSeed())
+        if pickup.Variant == PickupVariant.PICKUP_COLLECTIBLE then
+            local x = rng:RandomFloat()
+
+            if x < 0.5 then
+                variant = PickupVariant.PICKUP_TRINKET
+            end
+        end
+
+        Game():Spawn(EntityType.ENTITY_PICKUP, variant, spawnPosition, Vector(0,0), collider, subType, rng:GetSeed())
     end
 end
 

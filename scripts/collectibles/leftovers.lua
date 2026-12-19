@@ -4,6 +4,8 @@ function mod:ApplyLeftovers(rng, spawnPosition)
     local function f(player)
         local x = rng:RandomFloat()
         if player:HasCollectible(leftovers) then
+            Game():Spawn(EntityType.ENTITY_EFFECT, EffectVariant.HEART, player.Position - Vector(0,64), Vector(0, 0), player, 0, mod:RandomPositive())
+
             if x < 0.85 then
                 player:AddHearts(1)
             else

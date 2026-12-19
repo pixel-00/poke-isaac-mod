@@ -1,7 +1,7 @@
 <collectibles>
     <collectible id="1">
         <info text="x1.3 damage multiplier"/>
-        <info text="Isaac takes damage at the start of each new floor"/>
+        <info text="Chance for Isaac to take damage on room clear"/>
     </collectible>
     <collectible id="2">
         <info text="Grants 1-3 coins when defeating a boss"/>

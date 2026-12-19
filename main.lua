@@ -65,3 +65,5 @@ include("scripts.trinkets.focusSash")
 include("scripts.trinkets.keyCutter")
 include("scripts.trinkets.airBalloon")
 include("scripts.trinkets.magnifyingGlass")
+
+-- add nogreed tag to some items!!
